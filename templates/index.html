@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>minifax.</h1>
+<div class="tiles">
+<a class="tile" href="#inbox"><strong>{{ messages|length }}</strong>Inbox</a>
+<a class="tile" href="{{ url_for('send') }}"><strong>+</strong>Compose</a>
+</div>
+<div class="status"><small>SYSTEM STATUS</small><h2>Online</h2>
+{% if simulation %}Simulation mode{% else %}USB printing enabled{% endif %}
+<br><a href="/">Refresh inbox</a></div>
+<h2 id="inbox">inbox.</h2>
+{% for item in messages %}
+<article class="message">
+<h3>{{ item.sender }}</h3><small>{{ item.created }} / {{ item.status }}</small>
+<p>{{ item.message }}</p>
+<form method="post" action="{{ url_for('reprint', message_id=item.id) }}">
+<label>Access code<input type="password" name="pin" required></label>
+<button type="submit">Reprint</button>
+</form>
+</article>
+{% else %}<p>No incoming transmissions.</p>{% endfor %}
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>compose.</h1>
+<form method="post">
+<label>Your name<input name="sender" maxlength="40" required></label>
+<label>Message<textarea name="message" rows="6" maxlength="500" required></textarea></label>
+<label>Access code<input type="password" name="pin" required></label>
+<button type="submit">Send &amp; print</button>
+</form>
+<p><a href="/">Back to inbox</a></p>
+{% endblock %}

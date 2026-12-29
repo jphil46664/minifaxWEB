@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { background:#000; color:#fff; font-family:"Segoe UI",Arial,sans-serif; max-width:520px; margin:0 auto; padding:18px; }
+h1 { font-size:48px; font-weight:300; margin:12px 0 22px; }
+h2 { font-size:26px; font-weight:300; margin:8px 0; }
+h3 { color:#43b9e8; font-weight:400; margin:0 0 5px; }
+.eyebrow,small,footer { color:#aaa; font-size:12px; }
+.tiles { overflow:hidden; margin-bottom:8px; }
+.tile { float:left; width:49%; margin-right:1%; height:125px; padding:12px; background:#0078a8; color:#fff; text-decoration:none; font-size:18px; }
+.tile strong { display:block; font-size:44px; font-weight:300; }
+.status { background:#367b45; padding:14px; margin-bottom:24px; }
+.status small { color:#fff; }
+.message { background:#191919; padding:14px; margin-bottom:8px; }
+.message p { white-space:pre-wrap; word-wrap:break-word; }
+label { display:block; margin-top:12px; }
+input,textarea { display:block; width:100%; background:#222; border:1px solid #888; color:#fff; font:inherit; font-size:16px; padding:10px; margin:8px 0; }
+button { background:#0078a8; border:0; color:#fff; padding:14px; width:100%; font-size:16px; }
+a { color:#fff; }
+footer { margin-top:30px; }
